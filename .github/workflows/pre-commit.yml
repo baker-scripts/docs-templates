@@ -14,4 +14,4 @@ concurrency:
 
 jobs:
   pre-commit:
-    uses: baker-scripts/.github/.github/workflows/pre-commit.yml@3c1f3173b20fba4832b50116a455be4fc85a2ebc # main
+    uses: baker-scripts/.github/.github/workflows/pre-commit.yml@1840cbe67ba19c9db3253508fdda40197355abe7 # main
