@@ -175,6 +175,10 @@ The sample config uses Material for MkDocs with a dark-first palette (slate) and
 
 ## Development
 
+Run `pre-commit install` once per clone to install the commit and push hooks. Commit hooks run markdownlint, ShellCheck, yamllint, and the other lint checks, matching CI. Push hooks build the Plex guide, matching CI. Run everything with `pre-commit run --all-files --hook-stage pre-push`.
+
+To run the lint checks by hand:
+
 ```bash
 npx markdownlint-cli2 "**/*.md"
 shellcheck plex-guide/setup.sh
