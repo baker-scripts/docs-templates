@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented here. Releases follow [Semantic Versioning](https://semver.org/).
 
+## [1.12.3](https://github.com/baker-scripts/docs-templates/compare/v1.12.2...v1.12.3) (2026-12-01)
+
+
+### Fixes
+
+* **plex-guide:** add contact_name variable instead of hardcoded Jeeves ([58c4a29](https://github.com/baker-scripts/docs-templates/commit/58c4a29775c32465d8de6d17e23c758cdba55fc3))
+* **plex-guide:** send contact section and card to Jeeves ([197dfb0](https://github.com/baker-scripts/docs-templates/commit/197dfb0a7a33c1f92c8636685414082e1cc9529d))
+
 ## [1.12.2](https://github.com/baker-scripts/docs-templates/compare/v1.12.1...v1.12.2) (2026-11-25)
 
 
