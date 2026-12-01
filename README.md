@@ -143,10 +143,10 @@ contact_methods:
 
    If the template is a git submodule, run these copies in your build pipeline and do not edit the local copies.
 5. Copy `plex-guide/main.py` next to your `mkdocs.yml`. It provides the `contact_card()` macro that `index.md` calls.
-6. If you use both pages, make `admin_contact` a cross-page link. The contact anchor is generated from the `## Contact {{ admin_name }}` heading, so it exists only on `index.md` (for `admin_name: "AJ"` it is `#contact-aj`):
+6. If you use both pages, make `admin_contact` a cross-page link. The contact anchor is generated from the `## Contact Jeeves` heading, so it exists only on `index.md` (`#contact-jeeves`):
 
    ```yaml
-   admin_contact: "[Contact Admin](index.md#contact-aj)"
+   admin_contact: "[Contact Admin](index.md#contact-jeeves)"
    ```
 
    A same-page anchor fails the build in strict mode when the macro expands on `device-setup.md`.

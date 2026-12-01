@@ -625,13 +625,13 @@ If you need to move to a new Plex account (new email, etc.), {{ admin_name }} ca
 
 ---
 
-## Contact {{ admin_name }}
+## Contact Jeeves
 
-**Only contact {{ admin_name }} for these things:**
+**Only contact Jeeves for these things:**
 
-- [{{ media_url }}](https://{{ media_url }}){% if has_request_system %} or [{{ request_url }}](https://{{ request_url }}){% endif %} won't load at all (the server or its services are down — not a plex.tv issue)
+- [{{ media_url }}](https://{{ media_url }}){% if has_request_system %} or [{{ request_url }}](https://{{ request_url }}){% endif %} won't load at all (the server or its services are down — not a plex.tv issue). Jeeves escalates server problems itself.
 - You need to be added (send your email address)
-{% if has_migration %}- You're switching to a new account ({{ admin_name }} can migrate your watch history)
+{% if has_migration %}- You're switching to a new account (ask Jeeves to migrate your watch history)
 {% endif %}{% if not has_request_system %}- A movie/show has the wrong audio, bad quality, or missing subtitles
 {% endif %}- You're seeing payment prompts when you shouldn't be
 
