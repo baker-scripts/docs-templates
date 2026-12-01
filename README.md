@@ -59,6 +59,13 @@ Required:
 | `admin_contact` | How users reach you | `"Text John"` |
 | `media_url` | Plex access URL, no `https://` | `"plex.example.com"` |
 
+Optional contact settings:
+
+| Variable | Default | Description |
+| --- | --- | --- |
+| `contact_name` | `admin_name` | Name in the "Contact ..." heading and list, and in its anchor |
+| `contact_note` | unset | Sentence added to the "won't load" bullet in that list |
+
 Optional features (`true` shows the section, `false` hides it). Defaults are from `mkdocs.sample.yml`:
 
 | Variable | Default | Description |
@@ -143,10 +150,10 @@ contact_methods:
 
    If the template is a git submodule, run these copies in your build pipeline and do not edit the local copies.
 5. Copy `plex-guide/main.py` next to your `mkdocs.yml`. It provides the `contact_card()` macro that `index.md` calls.
-6. If you use both pages, make `admin_contact` a cross-page link. The contact anchor is generated from the `## Contact Jeeves` heading, so it exists only on `index.md` (`#contact-jeeves`):
+6. If you use both pages, make `admin_contact` a cross-page link. The contact anchor is generated from the `## Contact {{ contact_name }}` heading (`admin_name` when `contact_name` is unset), so it exists only on `index.md`. It is the slug of that name: `#contact-aj` for `AJ`, and it changes with `contact_name`:
 
    ```yaml
-   admin_contact: "[Contact Admin](index.md#contact-jeeves)"
+   admin_contact: "[Contact Admin](index.md#contact-aj)"
    ```
 
    A same-page anchor fails the build in strict mode when the macro expands on `device-setup.md`.
