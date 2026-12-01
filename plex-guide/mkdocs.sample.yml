@@ -60,6 +60,9 @@ extra:
   admin_contact: "Message Admin"          # How users should reach you (e.g., "Text John", "DM @admin", "Email admin@example.com")
   media_url: "app.plex.tv"               # URL where users access Plex (e.g., "plex.example.com")
 
+  # contact_name: "Admin"                # Optional: name in the "Contact ..." section; defaults to admin_name
+  # contact_note: ""                     # Optional: one sentence added to the "won't load" bullet
+
   # --- Optional features (set to false to hide sections) ---
   has_request_system: true                # Set to true if you run Seerr
   request_url: "requests.example.com"     # Seerr URL
