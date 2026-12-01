@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented here. Releases follow [Semantic Versioning](https://semver.org/).
 
+## [1.12.4](https://github.com/baker-scripts/docs-templates/compare/v1.12.3...v1.12.4) (2026-12-01)
+
+
+### Fixes
+
+* **ci:** pass -R to gh workflow run in release-please ([62dc62e](https://github.com/baker-scripts/docs-templates/commit/62dc62e96ecca96e55964955d0f218adc8e6127e))
+
 ## [1.12.3](https://github.com/baker-scripts/docs-templates/compare/v1.12.2...v1.12.3) (2026-12-01)
 
 
