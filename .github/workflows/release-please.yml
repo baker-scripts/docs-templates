@@ -31,6 +31,6 @@ jobs:
           PRS: ${{ steps.rp.outputs.prs }}
         run: |
           for branch in $(jq -r '.[].headBranchName' <<<"$PRS"); do
-            gh workflow run lint.yml --ref "$branch"
-            gh workflow run pre-commit.yml --ref "$branch"
+            gh workflow run -R "${{ github.repository }}" lint.yml --ref "$branch"
+            gh workflow run -R "${{ github.repository }}" pre-commit.yml --ref "$branch"
           done
