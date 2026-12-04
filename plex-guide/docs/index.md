@@ -141,7 +141,7 @@ If your stream was stopped or you're having trouble, find your situation below.
 | **Apple TV** | Open App Store → search "Plex" → download it |
 | **iPhone/iPad** | [Get it from the App Store](https://apps.apple.com/app/plex/id383457673) |
 | **Android** | [Get it from Google Play](https://play.google.com/store/apps/details?id=com.plexapp.android) |
-| **Computer** | Just go to [app.plex.tv](https://app.plex.tv) - no download needed |
+| **Computer** | Just go to [{{ media_url }}](https://{{ media_url }}) - no download needed |
 
 For more device setup help, see [Plex's official app guide](https://support.plex.tv/articles/categories/player-apps-platforms/).
 
@@ -364,7 +364,7 @@ For more help: [Plex Playback Quality Guide](https://support.plex.tv/articles/qu
 
 === "On Your Computer"
 
-    1. Go to [app.plex.tv](https://app.plex.tv)
+    1. Go to [{{ media_url }}](https://{{ media_url }})
     2. Click your profile picture (top-right)
     3. Click **"Sign Out"**
     4. Sign back in

@@ -423,7 +423,7 @@ The Plex app is the main way to watch {{ server_name }} on your phone or tablet.
 After installing, open the app, tap **Sign In**, and enter your Plex email and password. Tap {{ server_name }} on the left to start browsing.
 
 !!! note "One-Time Unlock Fee"
-    The Plex mobile app has a $5 one-time unlock fee to watch video. To skip this fee, watch via your phone's browser at [app.plex.tv](https://app.plex.tv) instead, or get [Plex Pass](https://www.plex.tv/plex-pass/) which includes the unlock.
+    The Plex mobile app has a $5 one-time unlock fee to watch video. To skip this fee, watch via your phone's browser at [{{ media_url }}](https://{{ media_url }}) instead, or get [Plex Pass](https://www.plex.tv/plex-pass/) which includes the unlock.
 
 ### Plexamp (Music)
 
@@ -443,14 +443,14 @@ Sign in with the same Plex account and select {{ server_name }} as your server. 
 
 The Plex web player works in any modern browser — no download required.
 
-1. Go to [app.plex.tv](https://app.plex.tv) and sign in with your Plex email and password
+1. Go to [{{ media_url }}](https://{{ media_url }}) and sign in with your Plex email and password
 2. Select **{{ server_name }}** from the left sidebar
 3. Browse and play content directly in your browser
 
-**Tip:** Bookmark [app.plex.tv](https://app.plex.tv) for quick access — or use [{{ media_url }}](https://{{ media_url }}) if your admin set up a direct link.
+**Tip:** Bookmark [{{ media_url }}](https://{{ media_url }}) for quick access.
 
 !!! note "Browser Limitations"
     The web player does not support 4K, HDR, or lossless audio — these require a native app or dedicated device. Most HD content plays without issues.
 
 !!! tip "Free Streaming"
-    The browser player is always free and does not require the $5 mobile unlock fee or a Plex Pass subscription. If you're on a phone or tablet, open your browser and go to [app.plex.tv](https://app.plex.tv) to watch without any fees.
+    The browser player is always free and does not require the $5 mobile unlock fee or a Plex Pass subscription. If you're on a phone or tablet, open your browser and go to [{{ media_url }}](https://{{ media_url }}) to watch without any fees.
