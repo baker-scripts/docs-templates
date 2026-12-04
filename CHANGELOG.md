@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented here. Releases follow [Semantic Versioning](https://semver.org/).
 
+## [1.12.5](https://github.com/baker-scripts/docs-templates/compare/v1.12.4...v1.12.5) (2026-12-04)
+
+
+### Fixes
+
+* **plex-guide:** link watch URLs to media_url instead of app.plex.tv ([d06c963](https://github.com/baker-scripts/docs-templates/commit/d06c9637d9506cee640a83203a4747802ac6604d))
+
 ## [1.12.4](https://github.com/baker-scripts/docs-templates/compare/v1.12.3...v1.12.4) (2026-12-01)
 
 
