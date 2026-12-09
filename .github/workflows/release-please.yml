@@ -35,20 +35,20 @@ jobs:
             gh workflow run -R "${{ github.repository }}" lint.yml --ref "$branch"
             gh workflow run -R "${{ github.repository }}" pre-commit.yml --ref "$branch"
           done
-      # Auto-merge fires only once the 4 required checks pass. A merge made
-      # with GITHUB_TOKEN triggers no push run, so re-dispatch this workflow
-      # after the merge to let release-please tag the release.
-      - name: Auto-merge release PRs and cut the release
+      # Auto-merge enabled here never fired in run 47250520590 although all 4
+      # required checks were green; merge directly once the checks pass. A
+      # merge made with GITHUB_TOKEN triggers no push run, so re-dispatch this
+      # workflow afterward to let release-please tag the release.
+      - name: Merge release PRs and cut the release
         if: ${{ steps.rp.outputs.prs_created == 'true' }}
         env:
           GH_TOKEN: ${{ github.token }}
           PRS: ${{ steps.rp.outputs.prs }}
         run: |
           for n in $(jq -r '.[].number' <<<"$PRS"); do
-            gh pr merge -R "${{ github.repository }}" "$n" --auto --rebase
             for _ in $(seq 1 40); do
               [ "$(gh pr view -R "${{ github.repository }}" "$n" --json state --jq .state)" = MERGED ] && break
-              sleep 10
+              gh pr merge -R "${{ github.repository }}" "$n" --rebase || sleep 10
             done
             [ "$(gh pr view -R "${{ github.repository }}" "$n" --json state --jq .state)" = MERGED ] \
               || { echo "::error::PR $n not merged within 400s"; exit 1; }
