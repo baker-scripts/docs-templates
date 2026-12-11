@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented here. Releases follow [Semantic Versioning](https://semver.org/).
 
+## [1.12.6](https://github.com/baker-scripts/docs-templates/compare/v1.12.5...v1.12.6) (2026-12-11)
+
+
+### Fixes
+
+* **ci:** approve release PR pull_request runs before merging ([50fe6d4](https://github.com/baker-scripts/docs-templates/commit/50fe6d47f099842c8c6c88e08aaa34f9c4eb2649))
+* **ci:** merge release PR directly instead of waiting on auto-merge ([1ca8c21](https://github.com/baker-scripts/docs-templates/commit/1ca8c2183e386c8e759459e726ea40aba30e92a6))
+
 ## [1.12.5](https://github.com/baker-scripts/docs-templates/compare/v1.12.4...v1.12.5) (2026-12-04)
 
 
