@@ -97,7 +97,7 @@ Optional features (`true` shows the section, `false` hides it). Defaults are fro
 | `has_fire_tv` | `true` | Fire TV Stick setup instructions |
 | `has_shield` | `true` | NVIDIA Shield setup instructions |
 
-`setup.sh` does not prompt for `has_wizarr_join`, `wizarr_join_url`, `invite_url_example`, `has_fire_tv`, `has_shield`, or `contact_methods`. Set those in `mkdocs.yml` by hand.
+`setup.sh` does not prompt for `has_wizarr_join`, `wizarr_join_url`, `invite_url_example`, `has_fire_tv`, `has_shield`, `contact_name`, `contact_note`, or `contact_methods`. Set those in `mkdocs.yml` by hand.
 
 ### Contact card
 
@@ -150,10 +150,10 @@ contact_methods:
 
    If the template is a git submodule, run these copies in your build pipeline and do not edit the local copies.
 5. Copy `plex-guide/main.py` next to your `mkdocs.yml`. It provides the `contact_card()` macro that `index.md` calls.
-6. If you use both pages, make `admin_contact` a cross-page link. The contact anchor is generated from the `## Contact {{ contact_name }}` heading (`admin_name` when `contact_name` is unset), so it exists only on `index.md`. It is the slug of that name: `#contact-aj` for `AJ`, and it changes with `contact_name`:
+6. If you use both pages, make `admin_contact` a cross-page link. The contact anchor is generated from the `## Contact {{ contact_name }}` heading (`admin_name` when `contact_name` is unset), so it exists only on `index.md`. It is the slug of that name: `#contact-john` for `John`, and it changes with `contact_name`:
 
    ```yaml
-   admin_contact: "[Contact Admin](index.md#contact-aj)"
+   admin_contact: "[Contact Admin](index.md#contact-john)"
    ```
 
    A same-page anchor fails the build in strict mode when the macro expands on `device-setup.md`.
@@ -185,7 +185,7 @@ shellcheck plex-guide/setup.sh
 yamllint -d relaxed .
 ```
 
-CI runs markdownlint, ShellCheck, and yamllint on pull requests. Adding a variable means updating `mkdocs.sample.yml`, `setup.sh`, and the table above. Adding a contact type means updating `main.py` and `mkdocs.sample.yml`.
+CI runs markdownlint, ShellCheck, and yamllint on pull requests and pushes to `main`. Adding a variable means updating `mkdocs.sample.yml`, `setup.sh`, and the table above. Adding a contact type means updating `main.py` and `mkdocs.sample.yml`.
 
 ## Contributing
 
