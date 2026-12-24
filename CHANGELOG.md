@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented here. Releases follow [Semantic Versioning](https://semver.org/).
 
+## [1.12.7](https://github.com/baker-scripts/docs-templates/compare/v1.12.6...v1.12.7) (2026-12-24)
+
+
+### Documentation
+
+* use a neutral contact example and list every unprompted variable ([1d61d7d](https://github.com/baker-scripts/docs-templates/commit/1d61d7dfeb750a3a9b7f414caa9aeb9ea1985c2c))
+
 ## [1.12.6](https://github.com/baker-scripts/docs-templates/compare/v1.12.5...v1.12.6) (2026-12-11)
 
 
