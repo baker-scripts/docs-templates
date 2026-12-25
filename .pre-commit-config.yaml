@@ -53,7 +53,8 @@ repos:
         name: mkdocs build (plex-guide, sample config)
         language: python
         additional_dependencies: ['mkdocs>=1.6.1,<2', mkdocs-material, mkdocs-macros-plugin]
-        entry: bash -c 'cd plex-guide && cp mkdocs.sample.yml mkdocs.yml && mkdocs build -q; rc=$?; rm -rf mkdocs.yml site; exit $rc'
+        # Builds in a temporary folder: a clone can hold its owner's mkdocs.yml and site.
+        entry: bash -c 'out=$(mktemp -d) || exit 1; mkdocs build -q -f plex-guide/mkdocs.sample.yml -d "$out"; rc=$?; rm -rf "$out"; exit $rc'
         pass_filenames: false
         files: ^plex-guide/
         stages: [pre-push]
