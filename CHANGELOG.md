@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented here. Releases follow [Semantic Versioning](https://semver.org/).
 
+## [1.12.8](https://github.com/baker-scripts/docs-templates/compare/v1.12.7...v1.12.8) (2026-12-26)
+
+
+### Fixes
+
+* **pre-commit:** build the guide in a temporary folder ([64bed95](https://github.com/baker-scripts/docs-templates/commit/64bed9509adb1efc5223c72b6b6cddc9178e7313))
+
 ## [1.12.7](https://github.com/baker-scripts/docs-templates/compare/v1.12.6...v1.12.7) (2026-12-24)
 
 
